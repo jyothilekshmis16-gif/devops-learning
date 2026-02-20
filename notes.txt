@@ -1,1 +1,2 @@
 DevOps learning day 1
+Git is important
